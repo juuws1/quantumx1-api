@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: quantumx-api
+    env: python
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "python3 main.py"
+    plan: free
